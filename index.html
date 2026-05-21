@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemplo de Site Semântico</title>
+    <style>
+        body { font-family: sans-serif; line-height: 1.6; margin: 0; padding: 0; }
+        header, footer { background: #1e5e00; color: white; padding: 1rem; text-align: center; }
+        nav a { color: white; margin: 0 10px; text-decoration: none; }
+        main { max-width: 800px; margin: 20px auto; padding: 0 20px; }
+        article { margin-bottom: 40px; }
+        aside { background: #f4f4f4; padding: 15px; margin-top: 20px; border-left: 4px solid #1e5e00; }
+        figure { text-align: center; background: #eee; padding: 10px; margin: 20px 0; }
+        figcaption { font-size: 0.9rem; color: #1e5e00; }
+    </style>
+</head>
+<body>
+
+    <!-- <header>: Cabeçalho principal do site -->
+    <header>
+        <h1>Diário do Automobilismo</h1>
+        
+        <!-- <nav>: Bloco de links de navegação global -->
+        <nav>
+            <a href="#noticias">Notícias</a> | 
+            <a href="file:///C:/Users/SEGUNDO-B/Desktop/portal%20not%C3%ADcias/pages/sobre.html">Sobre</a> | 
+            <a href="file:///C:/Users/SEGUNDO-B/Desktop/portal%20not%C3%ADcias/pages/contato.html">Contato</a>
+        </nav>
+    </header>
+
+    <!-- <main>: Conteúdo principal e exclusivo desta página -->
+    <main>
+
+        <!-- <section>: Agrupa conteúdos relacionados ao mesmo tema (Notícias) -->
+        <section id="noticias">
+            <h2>Últimas Notícias</h2>
+
+            <!-- <article>: Um conteúdo completo e independente (um post, uma notícia) -->
+            <article>
+                <header>
+                    <!-- <time>: Define uma data ou hora legível por máquinas -->
+                    <h3>BYD estuda entrar na F1 e outras competições de automobilismo.</h3>
+                    <p>Publicado em: <time datetime="2026-03-10">10 de Março de 2026</time></p>
+                </header>
+
+                <p>Segundo a agência Bloomberg, a estratégia ainda está sob análise; o objetivo é acelerar <mark>desenvolvimento de motorizações híbridas<mark> e consolidar expansão internacional</p>
+                <!-- <mark>: Destaca/grifa um texto que tem relevância no momento -->
+
+                <!-- <figure>: Encapsula um conteúdo ilustrativo (imagem, gráfico, código) -->
+                <figure>
+                    <img src="https://i0.statig.com.br/bancodeimagens/c8/ds/tt/c8dsttxzts19i3l5fy6pdf72e.jpg" alt="carro da formula 1" style="max-width:100%; height:auto;">
+                    <!-- <figcaption>: A legenda do conteúdo que está dentro da <figure> -->
+                    <figcaption>Pojeção de possível carro da BYD na F1</figcaption>
+                </figure>
+
+                <p>A BYD pretende reforçar o desenvolvimento de tecnologias voltadas a veículos híbridos e elétricos</p>
+
+                <!-- <details>: Cria uma caixa retrátil que o usuário pode abrir e fechar -->
+                <details>
+                    <!-- <summary>: O título visível da caixa do <details> -->
+                    <summary>Clique aqui para ver mais</summary>
+                    <p>o projeto ainda está em estágio de análise interna, ou seja, não houve qualquer sinalização formal à Federação Internacional de Automobilismo (FIA) ou Liberty Media, detentora dos direitos comerciais da F1, a respeito.</p>
+                </details>
+            </article>
+            <article>
+                <header>
+                    <!-- <time>: Define uma data ou hora legível por máquinas -->
+                    <h3>Ultimate Drift definiu campeões brasileiros da temporada 2025.</h3>
+                    <p>Publicado em: <time datetime="2026-03-09">09 de Março de 2026</time></p>
+                </header>
+
+                <p>O Campeonato Brasileiro de Drift 2025 teve seus campeões definidos após sete etapas disputadas ao longo da temporada, realizadas em cinco cidades diferentes, já que duas delas sediaram etapas duplas.</p>
+                <!-- <mark>: Destaca/grifa um texto que tem relevância no momento -->
+
+                <!-- <figure>: Encapsula um conteúdo ilustrativo (imagem, gráfico, código) -->
+                <figure>
+                    <img src="https://i2.wp.com/www.highspeedbrazil.com.br/wp-content/uploads/2021/05/WhatsApp-Image-2021-05-01-at-16.04.35.jpg?fit=1200%2C763&ssl=1" alt="Ultimate Drift, organizadora oficial de drift no Brasil" style="max-width:100%; height:auto;">
+                    <!-- <figcaption>: A legenda do conteúdo que está dentro da <figure> -->
+                    <figcaption>Organização oficial de competição de drift no Brasil</figcaption>
+                </figure>
+
+                <p>Na categoria Pro, João Baptista Barion Neto conquistou o título brasileiro e Matheus Meira Sartor encerrou a temporada na segunda colocação.</p>
+
+                <!-- <details>: Cria uma caixa retrátil que o usuário pode abrir e fechar -->
+                <details>
+                    <!-- <summary>: O título visível da caixa do <details> -->
+                    <summary>Clique aqui para ver mais</summary>
+                    <p>As provas passaram por Santa Luzia (MG), Londrina (PR), Balneário Camboriú (SC), Ribeirão Preto (SP) e Piracicaba (SP), reunindo pilotos de diferentes regiões do país.</p>
+                </details>
+            </article>
+            <article>
+                <header>
+                    <!-- <time>: Define uma data ou hora legível por máquinas -->
+                    <h3>Volkswagen fecha parceria com a Uber para vender carros a motoristas de app, mas o maior ganho vem no fim: até 12% e cashback com 280 viagens/mês.</h3>
+                    <p>Publicado em: <time datetime="2026-03-05">05 de Março de 2026</time></p>
+                </header>
+
+                <p>A Volkswagen anúnciou uma parceria com a Uber para oferecer condições especiais para motoristas de aplicativos na compra de veículos novos e seminovos da marca, um dia após o anúncio do programa <mark>Move Motoristas</mark> do Governo Federal.</p>
+                <!-- <mark>: Destaca/grifa um texto que tem relevância no momento -->
+
+                <!-- <figure>: Encapsula um conteúdo ilustrativo (imagem, gráfico, código) -->
+                <figure>
+                    <img src="https://statics.otvfoco.com.br/2025/08/5-melhores-carros-incluindo-n%C2%B01-Volks-psra-motoristas-Uber-Black.jpg" alt="Volkswagen e Uber" style="max-width:100%; height:auto;">
+                    <!-- <figcaption>: A legenda do conteúdo que está dentro da <figure> -->
+                    <figcaption>Volkswagen e Uber</figcaption>
+                </figure>
+
+                <p>A iniciativa contempla descontos de até 12% para compras à vista, enquanto para aquisição por meio de financiamento, os motoristas poderão contar com um programa especial de chashback com a Volkswagen Financial Services.</p>
+
+                <!-- <details>: Cria uma caixa retrátil que o usuário pode abrir e fechar -->
+                <details>
+                    <!-- <summary>: O título visível da caixa do <details> -->
+                    <summary>Clique aqui para ver mais</summary>
+                    <p>No caso de carros novos, o motorista deve realizar, no mínimo, 280 viagens por mês.</p>
+                </details>
+            </article>
+            <article>
+                <header>
+                    
+                </header>
+            </article>
+            
+        </section>
+
+        <!-- <aside>: Conteúdo periférico, que complementa o principal (como uma barra lateral) -->
+        <aside>
+            <h3>Você sabia?</h3>
+            <p>Em 1899, Ferdinand Porsche, ainda muito jovem, desenvolveu o Lohner-Porsche Mixte Hybrid, considerado por muitos o primeiro carro híbrido funcional da história.</p>
+        </aside>
+
+    </main>
+
+    <!-- <footer>: Rodapé com informações de copyright, autor ou contato -->
+    <footer>
+        <p>&copy; 2026 Diário do Automobilismo. Todas as notícias sobre o mundo automotivo.</p>
+    </footer>
+
+</body>
+</html>
